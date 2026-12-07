@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-07T13:15:54.208360+00:00",
+  "trained_at": "2026-12-07T13:30:58.864446+00:00",
   "feature_names": [
     "vol",
     "pnl_proxy",
@@ -31,15 +31,15 @@
     "roc_auc": 0.8423529713508938
   },
   "coefficients": {
-    "vol": 0.3130255057342954,
-    "pnl_proxy": -1.0152578173141331,
+    "vol": 0.3130255057342977,
+    "pnl_proxy": -1.015257817314135,
     "abs_entry_z": 0.45588190051751026,
-    "confidence": 0.35380664735971834,
-    "exit_z": -0.14259656977825533,
-    "velocity": 0.11733998615141265,
+    "confidence": 0.3538066473597173,
+    "exit_z": -0.1425965697782557,
+    "velocity": 0.11733998615141356,
     "bars_held": -0.9878012414739045,
-    "half_life": 1.623133792787759,
-    "bias": 0.9815785057526006
+    "half_life": 1.6231337927877576,
+    "bias": 0.9815785057526026
   },
   "model_path": "models/logistic_exit_model.pkl",
   "scaler_path": "models/feature_scaler.pkl"
