@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-07T16:31:10.828282+00:00",
+  "trained_at": "2026-12-07T16:45:54.343438+00:00",
   "feature_names": [
     "vol",
     "pnl_proxy",
@@ -23,23 +23,23 @@
     "n_train": 3757,
     "n_test": 1355,
     "class_balance": {
-      "label_0": 485,
-      "label_1": 4627,
-      "positive_rate": 0.9051251956181534
+      "label_0": 486,
+      "label_1": 4626,
+      "positive_rate": 0.9049295774647887
     },
     "accuracy": 0.9188191881918819,
-    "roc_auc": 0.840807663700018
+    "roc_auc": 0.8410256739080253
   },
   "coefficients": {
-    "vol": 0.3219912909022886,
-    "pnl_proxy": -1.054837996181797,
-    "abs_entry_z": 0.5167191583472426,
-    "confidence": 0.36418054135794903,
-    "exit_z": -0.165327223801394,
-    "velocity": 0.09934329018753628,
-    "bars_held": -0.9873554335378246,
-    "half_life": 1.6290125591602695,
-    "bias": 1.005762042102511
+    "vol": 0.32108323667811656,
+    "pnl_proxy": -1.0568079364815066,
+    "abs_entry_z": 0.5112234344196559,
+    "confidence": 0.36946241776204736,
+    "exit_z": -0.1697561880625967,
+    "velocity": 0.10782701519032327,
+    "bars_held": -0.9985142270260056,
+    "half_life": 1.6350082463602655,
+    "bias": 1.007015903131308
   },
   "model_path": "models/logistic_exit_model.pkl",
   "scaler_path": "models/feature_scaler.pkl"
